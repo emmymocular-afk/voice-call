@@ -1,0 +1,6 @@
+{
+  "name": "Talk, Text and Voice Calls",
+  "description": "A comprehensive virtual calling and texting suite featuring AI-powered contact companions, a live audio-visual call interface, a standard dialer pad, and message threads.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
