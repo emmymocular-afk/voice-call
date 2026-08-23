@@ -65,3 +65,5 @@ This project is licensed under the GNU General Public License v3.0 - see the [LI
 ## Support
 
 For issues, questions, or suggestions, please open an [issue](https://github.com/emmymocular-afk/voice-call/issues) on GitHub.
+
+<img width="300" height="499" alt="voice" src="https://github.com/user-attachments/assets/35e39e4c-2a65-4063-9d58-2a1e662d2eb1" />
